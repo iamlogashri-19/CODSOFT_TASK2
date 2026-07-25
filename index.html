@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium To-Do List</title>
+    <!-- CSS link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="todo-app">
+        <h2>✨ My Task Master</h2>
+        
+        <!-- Input section with Validation -->
+        <div class="input-group">
+            <input type="text" id="task-input" placeholder="What needs to be done?">
+            <button id="add-btn">Add Task</button>
+        </div>
+
+        <!-- Search and Filter Section -->
+        <div class="search-filter-group">
+            <input type="text" id="search-box" placeholder="🔍 Search tasks...">
+            <select id="filter-box">
+                <option value="all">📁 All Tasks</option>
+                <option value="pending">⏳ Pending</option>
+                <option value="completed">✅ Completed</option>
+            </select>
+        </div>
+
+        <!-- Dynamic Counter Display -->
+        <div class="status-dashboard">
+            <div class="status-card pending">
+                <span class="count-num" id="pending-count">0</span>
+                <span class="count-label">Pending</span>
+            </div>
+            <div class="status-card completed">
+                <span class="count-num" id="completed-count">0</span>
+                <span class="count-label">Completed</span>
+            </div>
+        </div>
+
+        <!-- Dynamic Task Container -->
+        <ul id="task-list"></ul>
+    </div>
+
+    <!-- JS link -->
+    <script src="script.js"></script>
+</body>
+</html>
