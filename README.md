@@ -19,7 +19,7 @@ A responsive task management application that helps users organize daily tasks e
 - Local Storage API
 
 ## Live Demo
-https://iamlogashri-19.github.io/To-Do-List-App/
+https://iamlogashri-19.github.io/CODSOFT_TASK2/
 
 ## GitHub Repository
 https://github.com/iamlogashri-19/CODSOFT_TASK2
