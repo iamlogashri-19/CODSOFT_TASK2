@@ -22,7 +22,7 @@ A responsive task management application that helps users organize daily tasks e
 https://your-live-demo-link
 
 ## GitHub Repository
-https://github.com/yourusername/repository-name
+https://github.com/iamlogashri-19/CODSOFT_TASK2
 
 ## Author
 Loga Shri
